@@ -128,12 +128,6 @@ export PATH="$PATH:/home/svt/.local/share/coursier/bin"
 export PATH="$PATH:/usr/bin"
 
 
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f '/home/svt/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/home/svt/Downloads/google-cloud-sdk/path.zsh.inc'; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f '/home/svt/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/svt/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
-
 # The next line updates PATH for Yandex Cloud CLI.
 if [ -f '/home/svt/yandex-cloud/path.bash.inc' ]; then source '/home/svt/yandex-cloud/path.bash.inc'; fi
 
@@ -147,3 +141,9 @@ if [ -f '/home/svt/yandex-cloud/completion.zsh.inc' ]; then source '/home/svt/ya
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/home/svt/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/home/svt/Downloads/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/home/svt/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/svt/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
